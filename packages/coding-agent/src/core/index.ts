@@ -74,4 +74,18 @@ export {
 	type TurnStartEvent,
 	type WorkingIndicatorOptions,
 } from "./extensions/index.ts";
+// Model Context Protocol (MCP) support
+export {
+	createMcpExtension,
+	type LoadedMcpConfig,
+	loadMcpConfig,
+	type McpCallToolResult,
+	McpClient,
+	type McpClientOptions,
+	type McpContentBlock,
+	type McpExtensionOptions,
+	type McpServerConfig,
+	type McpToolDefinition,
+	type ResolvedMcpServer,
+} from "./mcp/index.ts";
 export { createSyntheticSourceInfo } from "./source-info.ts";

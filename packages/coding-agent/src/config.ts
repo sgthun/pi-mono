@@ -480,6 +480,11 @@ export function getAgentDir(): string {
 	return join(homedir(), CONFIG_DIR_NAME, "agent");
 }
 
+/** Get path to the MCP server config file (e.g., ~/.pi/mcp.json) */
+export function getMcpConfigPath(): string {
+	return join(homedir(), CONFIG_DIR_NAME, "mcp.json");
+}
+
 /** Get path to user's custom themes directory */
 export function getCustomThemesDir(): string {
 	return join(getAgentDir(), "themes");

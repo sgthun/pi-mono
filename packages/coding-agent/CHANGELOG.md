@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Added
+
+- Added Model Context Protocol (MCP) support. Define stdio MCP servers in `~/.pi/mcp.json`; their tools are exposed to the agent and toggled per session with the `/mcp` command. Tools are disabled by default; set `"autoStart": true` on a server to enable its tools automatically. See [MCP](docs/mcp.md).
+
 ## [0.75.4] - 2026-05-20
 
 ### New Features
